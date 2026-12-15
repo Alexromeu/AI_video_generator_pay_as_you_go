@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>vidgen</title>
+<link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+<header>
+  <h1>vidgen</h1>
+  <nav class="tabs">
+    <button data-tab="generate">Generate</button>
+    <button data-tab="edit">Edit video</button>
+  </nav>
+  <span class="muted" id="outdir"></span>
+</header>
+
+<main>
+  <section class="panel" id="create">
+    <h2>New video</h2>
+    <label class="field">
+      <span>Model</span>
+      <select id="model"></select>
+      <small id="model-desc" class="muted"></small>
+    </label>
+    <form id="form"></form>
+    <button id="generate" class="primary">Generate</button>
+    <p id="form-error" class="error"></p>
+    <p class="muted small">Each generation is charged to your Higgsfield balance. Failed or rejected jobs are not charged.</p>
+  </section>
+
+  <section class="panel" id="edit" hidden></section>
+
+  <section class="panel" id="library">
+    <h2>Media library</h2>
+    <label id="drop" class="drop">
+      Drop images, videos or audio here, or click to upload
+      <input type="file" id="file" multiple accept="image/*,video/*,audio/*" hidden>
+    </label>
+    <div id="lib-grid" class="grid"></div>
+  </section>
+
+  <section class="panel" id="jobs-panel">
+    <h2 id="jobs-title">Jobs</h2>
+    <div id="jobs"></div>
+  </section>
+</main>
+
+<template id="tile">
+  <div class="tile"><div class="thumb"></div><div class="name"></div></div>
+</template>
+
+<script src="/static/app.js"></script>
+<script src="/static/edit.js"></script>
+</body>
+</html>

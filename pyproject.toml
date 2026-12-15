@@ -1,0 +1,17 @@
+[project]
+name = "higgings-videos"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "fastapi>=0.143.2",
+    "google>=3.0.0",
+    "google-genai>=2.31.0",
+    "higgsfield-client>=0.2.0",
+    "httpx>=0.28.1",
+    "python-dotenv>=1.2.4",
+    "python-multipart>=0.0.34",
+    "requests>=2.34.2",
+    "uvicorn>=0.54.0",
+]
